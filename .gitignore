@@ -1,0 +1,19 @@
+# Generated data
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Visual Studio / Analysis Services build output and user settings
+.vs/
+bin/
+obj/
+*.user
+*.suo
+
+# Editors
+.vscode/
+.idea/
